@@ -1,0 +1,5 @@
+{
+  "name": "Dream Garden Designer",
+  "description": "An AI-powered application to help you design your dream garden. Generate layouts and plant visuals based on your preferences, and iteratively edit the image with text prompts using Gemini.",
+  "requestFramePermissions": []
+}
